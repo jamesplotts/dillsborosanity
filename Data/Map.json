@@ -1,0 +1,341 @@
+{
+  "graph": {
+    "nodes": {
+      "jamesplotts/dillsborosanity/main-sw": {
+        "position": [
+          21277.9146,
+          601.0187,
+          -1634.4926
+        ],
+        "rotation": [
+          -0.0492,
+          129.5254,
+          0.0
+        ]
+      },
+      "jamesplotts/dillsborosanity/tie-mid": {
+        "position": [
+          21303.1325,
+          601.052,
+          -1650.6095
+        ],
+        "rotation": [
+          -0.0781,
+          116.0286,
+          0.0
+        ]
+      },
+      "N1ch": null,
+      "Ng20": null,
+      "jamesplotts/dillsborosanity/coal-sw": {
+        "position": [
+          21509.5822,
+          601.5,
+          -1699.0635
+        ],
+        "rotation": [
+          0.0,
+          277.1349,
+          0.0
+        ]
+      },
+      "jamesplotts/dillsborosanity/coal-mid": {
+        "position": [
+          21456.7175,
+          601.5,
+          -1696.6307
+        ],
+        "rotation": [
+          0.0,
+          280.2274,
+          0.0
+        ]
+      },
+      "jamesplotts/dillsborosanity/coal-end": {
+        "position": [
+          21407.2729,
+          601.5,
+          -1684.7235
+        ],
+        "rotation": [
+          0.0,
+          286.9218,
+          0.0
+        ]
+      },
+      "Ntky0sjko": null,
+      "jamesplotts/dillsborosanity/rip-sw": {
+        "position": [
+          21441.8635,
+          601.5,
+          -1648.4995
+        ],
+        "rotation": [
+          0.0,
+          292.5,
+          0.0
+        ]
+      },
+      "jamesplotts/dillsborosanity/rip1-end": {
+        "position": [
+          21310.6726,
+          601.5,
+          -1594.1585
+        ],
+        "rotation": [
+          0.0,
+          292.5,
+          0.0
+        ]
+      },
+      "jamesplotts/dillsborosanity/rip2-mid": {
+        "position": [
+          21395.7352,
+          601.5,
+          -1623.9806
+        ],
+        "rotation": [
+          0.0,
+          292.5,
+          0.0
+        ]
+      },
+      "jamesplotts/dillsborosanity/rip2-end": {
+        "position": [
+          21312.586,
+          601.5,
+          -1589.5391
+        ],
+        "rotation": [
+          0.0,
+          292.5,
+          0.0
+        ]
+      }
+    },
+    "segments": {
+      "jamesplotts/dillsborosanity/main-west": {
+        "a": "Nhnf",
+        "b": "jamesplotts/dillsborosanity/main-sw",
+        "groupId": "sy-db"
+      },
+      "Ssb4": {
+        "a": "jamesplotts/dillsborosanity/main-sw",
+        "b": "Nlbz",
+        "groupId": "sy-db"
+      },
+      "jamesplotts/dillsborosanity/tie-1": {
+        "a": "jamesplotts/dillsborosanity/main-sw",
+        "b": "jamesplotts/dillsborosanity/tie-mid",
+        "groupId": "db-engsvc"
+      },
+      "jamesplotts/dillsborosanity/tie-2": {
+        "a": "jamesplotts/dillsborosanity/tie-mid",
+        "b": "N5lw",
+        "groupId": "db-engsvc"
+      },
+      "S5eb": null,
+      "Stky0t4nv": null,
+      "Stky0fpwg": {
+        "a": "Ntky073nr",
+        "b": "jamesplotts/dillsborosanity/coal-sw",
+        "groupId": "db-engsvc"
+      },
+      "jamesplotts/dillsborosanity/tt-left-2": {
+        "a": "jamesplotts/dillsborosanity/coal-sw",
+        "b": "Nuys",
+        "groupId": "db-engsvc"
+      },
+      "jamesplotts/dillsborosanity/coal-lead": {
+        "a": "jamesplotts/dillsborosanity/coal-sw",
+        "b": "jamesplotts/dillsborosanity/coal-mid",
+        "groupId": "db-engsvc"
+      },
+      "jamesplotts/dillsborosanity/coal-spur": {
+        "a": "jamesplotts/dillsborosanity/coal-mid",
+        "b": "jamesplotts/dillsborosanity/coal-end",
+        "groupId": "db-engsvc"
+      },
+      "jamesplotts/dillsborosanity/rip-lead": {
+        "a": "Ntky01033",
+        "b": "jamesplotts/dillsborosanity/rip-sw",
+        "groupId": "db-engsvc"
+      },
+      "jamesplotts/dillsborosanity/rip-1": {
+        "a": "jamesplotts/dillsborosanity/rip-sw",
+        "b": "jamesplotts/dillsborosanity/rip1-end",
+        "groupId": "db-engsvc"
+      },
+      "jamesplotts/dillsborosanity/rip-2-turnout": {
+        "a": "jamesplotts/dillsborosanity/rip-sw",
+        "b": "jamesplotts/dillsborosanity/rip2-mid",
+        "groupId": "db-engsvc"
+      },
+      "Sa4s": {
+        "a": "jamesplotts/dillsborosanity/rip2-mid",
+        "b": "jamesplotts/dillsborosanity/rip2-end",
+        "groupId": "db-engsvc"
+      }
+    }
+  },
+  "ops": {
+    "areas": {
+      "dillsboro": {
+        "industries": {
+          "dillsboro-roundhouse-ops": {
+            "trackSpans": {
+              "dbes-repair1": [
+                "jamesplotts/dillsborosanity/rip-1|a|42.0",
+                "jamesplotts/dillsborosanity/rip-1|b|2.0"
+              ],
+              "dbes-repair2": [
+                "Sa4s|a|2.0",
+                "Sa4s|b|2.0"
+              ],
+              "delivery": [
+                "jamesplotts/dillsborosanity/coal-spur|b|1.5000",
+                "jamesplotts/dillsborosanity/coal-spur|a|28.9571"
+              ],
+              "dillsboro-coaling-tower": [
+                "jamesplotts/dillsborosanity/coal-spur|b|35.7578",
+                "jamesplotts/dillsborosanity/coal-spur|a|5.0610"
+              ],
+              "dillsboro-diesel-stand": [
+                "jamesplotts/dillsborosanity/coal-spur|b|23.9323",
+                "jamesplotts/dillsborosanity/coal-spur|a|16.3850"
+              ]
+            },
+            "components": {
+              "rip-parts": {
+                "trackSpans": [
+                  "dbes-roundhouse3",
+                  "dbes-roundhouse2",
+                  "dbes-roundhouse1",
+                  "dbes-repair2",
+                  "dbes-repair1",
+                  "delivery"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "objects": {
+    "coaling-tower-dillsboro": {
+      "anchor": {
+        "location": "Scfr|b|120.00000",
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angle": -90.0,
+        "snapToTerrain": false
+      },
+      "position": [
+        21447.1634,
+        601.5,
+        -1704.5315
+      ],
+      "rotation": [
+        0.0,
+        191.3297,
+        0.0
+      ]
+    },
+    "water-column-dillsboro-yd": {
+      "anchor": {
+        "location": "Scfr|b|108.23000",
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angle": -90.0,
+        "snapToTerrain": false
+      },
+      "position": [
+        21458.735,
+        601.5,
+        -1706.6814
+      ],
+      "rotation": [
+        0.0,
+        189.6851,
+        0.0
+      ]
+    },
+    "db-diesel-stand": {
+      "anchor": {
+        "location": "Scfr|b|133.77000",
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angle": 0.0,
+        "snapToTerrain": false
+      },
+      "position": [
+        21433.7065,
+        601.5,
+        -1701.6145
+      ],
+      "rotation": [
+        0.0,
+        283.0978,
+        0.0
+      ]
+    },
+    "jamesplotts/dillsborosanity/repair-mask": {
+      "kind": "CurveMask",
+      "positionA": [
+        0.0,
+        0.0,
+        -78.0
+      ],
+      "rotationA": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sizeA": 1.0,
+      "positionB": [
+        0.0,
+        0.0,
+        82.0
+      ],
+      "rotationB": [
+        0.0,
+        180.0,
+        0.0
+      ],
+      "sizeB": 1.0,
+      "radiusNoise": 2.0,
+      "noiseScale": 1.0,
+      "order": 0,
+      "radius": 8.0,
+      "falloff": 12.0,
+      "flattenHeightmap": true,
+      "biomeClass": 0,
+      "position": [
+        21379.9964,
+        601.0,
+        -1620.1673
+      ],
+      "rotation": [
+        0.0,
+        292.5,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "folder": "Ftky0hxxj"
+    }
+  }
+}
