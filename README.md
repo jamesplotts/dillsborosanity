@@ -1,5 +1,7 @@
 # Dillsboro Sanity
 
+**Download:** [railroadermods.com/mod/dillsborosanity](https://railroadermods.com/mod/dillsborosanity) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=dillsborosanity
 
 A track and facility layout mod for Railroader 0.6 (Maintenance of Way) that restores through-service fueling at the Dillsboro Engine Service facility.
