@@ -1,8 +1,9 @@
 {
   "identifier": "jamesplotts/dillsboro-sanity",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "Dillsboro Sanity",
   "author": "jamesplotts",
+  "url": "https://github.com/jamesplotts/dillsborosanity",
   "description": "Reworks the Dillsboro Engine Service layout so through trains can refuel and water without reversing: ties the west bypass track back into the mainline, moves the coaling tower, water stand, and diesel stand onto the through track with a dedicated coal/diesel supply spur, removes the old inner repair stub, and adds two new long repair tracks on the far side of the turntable and roundhouse.",
   "dependencies": {
     "required": ["rr/game >=0.6.0"]
